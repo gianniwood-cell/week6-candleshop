@@ -1,0 +1,77 @@
+/* GENERAL STYLES */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    margin: 0;
+}
+
+p {
+    margin: 0.5rem 0;
+}
+
+/* PARALLAX SECTIONS */
+.intro-image, .packaging-image, .tutorials-image {
+    height: 80vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.intro-image {
+    background-image: url('../images/intro.webp'); /* Replace with your Pexels image */
+}
+
+.packaging-image {
+    background-image: url('../images/packeging.jpeg'); /* Replace with your Pexels image */
+    clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 90%); /* example clip-path */
+}
+
+.tutorials-image {
+    background-image: url('../images/tutorials.jpeg'); /* Replace with your Pexels image */
+}
+
+/* TEXT ANIMATIONS */
+.intro-image__text, .packaging-image__text, .tutorials-image__text {
+    animation: fadeInUp 1.5s ease-in-out;
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* TEXT SECTIONS WITH BACKGROUND COLORS */
+.intro-text {
+    background-color: #f8f4f0;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+.footer .social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #ffcc00;
+}
